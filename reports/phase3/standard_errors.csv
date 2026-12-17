@@ -1,0 +1,6 @@
+parameter,n,estimate,se,method
+Overall mean ESR1,1082,5.709334133650258,0.08303941254410098,Sample SD / sqrt(n)
+Mean ESR1 - ER Positive,795,6.877289088530592,0.058939342743657384,Sample SD / sqrt(n)
+Mean ESR1 - ER Negative,237,1.708344856973303,0.10610823171045247,Sample SD / sqrt(n)
+Mean difference - Positive minus Negative,1032,5.168944231557289,0.12137875827249754,Welch independent samples
+ER positive proportion,1032,0.7703488372093024,0.013092970561325884,Binomial plug-in SE
